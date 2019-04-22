@@ -26,7 +26,7 @@
 
 # Clusters
 * Crear un cluster
-    - Seleccionar el tipo de computador para los nodos del cluster
+    - Seleccionar el tipo de hardware para los nodos del cluster
 * Cluster privado
     - https://cloud.google.com/kubernetes-engine/docs/how-to/private-clusters#private_master 
 * Usar discos persistentes 
@@ -37,7 +37,8 @@
 * Secrets
     - https://kubernetes.io/docs/concepts/configuration/secret/ 
     - https://cloud.google.com/kubernetes-engine/docs/concepts/secret
-
+* Ref
+    - [Como crear un cluster desde la consola de Google](https://github.com/DevBenHa/researches/blob/master/kubernetes/files/Como-crear-un-cluster-en-kubernetes-engine.pdf)
 # Config Maps
 Ejemplo de archivo YML de configmap
   - https://drive.google.com/open?id=1-KnFDvPNdjOBdifw2YY2RrLDqdgsLW4k 
