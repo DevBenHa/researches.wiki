@@ -9,12 +9,6 @@
 * Kubernetes engine - kubectl
   - [Como instalar kubectl](https://cloud.google.com/kubernetes-engine/docs/quickstart)
 
-## Archivos YAML
-  - Claims
-  - Discos y volúmenes persistentes
-  - Deployments
-  - Services
-  - Pods
 ## Crear Imagenes de Docker
 * Dockerfile
     - Cómo crear una imagen de docker 
@@ -28,29 +22,37 @@
 * Crear un cluster
     - Seleccionar el tipo de hardware para los nodos del cluster
 * Cluster privado
-    - https://cloud.google.com/kubernetes-engine/docs/how-to/private-clusters#private_master 
+    - [Configurar cluster privado](https://cloud.google.com/kubernetes-engine/docs/how-to/private-clusters#private_master)
 * Usar discos persistentes 
-    - https://cloud.google.com/kubernetes-engine/docs/tutorials/persistent-disk 
+    - [Disco persistente de GCE](https://cloud.google.com/kubernetes-engine/docs/tutorials/persistent-disk)
 * Config Maps
-    - https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-configmap/#create-a-configmap 
-    - https://cloud.google.com/kubernetes-engine/docs/concepts/configmap 
+    - [Documentacion kubernetes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-configmap/#create-a-configmap)
+    - [Documentación Google](https://cloud.google.com/kubernetes-engine/docs/concepts/configmap)
 * Secrets
-    - https://kubernetes.io/docs/concepts/configuration/secret/ 
-    - https://cloud.google.com/kubernetes-engine/docs/concepts/secret
+    - [Documentacion kubernetes](https://kubernetes.io/docs/concepts/configuration/secret/)
+    - [Documentación Google](https://cloud.google.com/kubernetes-engine/docs/concepts/secret)
 * Ref
     - [Como crear un cluster desde la consola de Google](https://github.com/DevBenHa/researches/blob/master/kubernetes/files/Como-crear-un-cluster-en-kubernetes-engine.pdf)
 # Config Maps
 Ejemplo de archivo YML de configmap
-  - https://drive.google.com/open?id=1-KnFDvPNdjOBdifw2YY2RrLDqdgsLW4k 
+  - [Deployment Template + ConfigMap ](https://github.com/DevBenHa/researches/blob/master/kubernetes/files/templates/Deploy-using-config-maps.yaml) 
 # Archivos YAML
-Ejemplos de archivo YML 
+  - [YAML sintaxis PDF oficial](https://yaml.org/spec/1.2/spec.pdf)
+  - [YAML sintaxis oficial](https://yaml.org/spec/1.2/spec.html)
+  - [Yaml sintaxis segun wikipedia](https://en.wikipedia.org/wiki/YAML)
+  - Claims
+  - Discos y volúmenes persistentes
+  - Deployments
+  - Services
+  - Pods
+#Ejemplos de archivo YAML 
 * POD
-  - https://drive.google.com/open?id=1CRJVpEGWddqC-lnR_5riWBgYhV_eQVR6 
+  - [Deployment + Montaje de un Volumen Persistente](https://drive.google.com/open?id=1CRJVpEGWddqC-lnR_5riWBgYhV_eQVR6)
 * Volumen
-  - https://drive.google.com/open?id=11RTAlVfd6kWF0YAst8S526J17OrB1Anu 
+  - [Volume Claim + Persistent Volume Claim](https://drive.google.com/open?id=11RTAlVfd6kWF0YAst8S526J17OrB1Anu)
 * Servicio
   - https://drive.google.com/open?id=1TuaS8xt3nTsomaqmHvUs9BS7gfS1NGL4 
-  - https://docs.google.com/document/d/1zdwqt_x5_cqOlUzsQfG--Ej_8tnlNlDef0Z0l4ORzp0/edit?usp=sharing Como crear un servicio desde la GUI
+  - [Como exponer un Servicio desde GKE](https://github.com/DevBenHa/researches/blob/master/kubernetes/files/Como%20crear%20un%20servicio.pdf)
 
 
 ## Ejemplo Funcional
@@ -65,8 +67,8 @@ Ejemplos de archivo YML
  * ...
 
 # Monitoreo
- * Se necesitan roles de owner casi, esto hay que revisarlo.
+ * Google Stackdriver
 # Reporte de errores
- * edit permission for this project
+ * Google Error reporter
 # Ejemplos:
   * https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes/#0 
